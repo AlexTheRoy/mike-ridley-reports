@@ -5,87 +5,172 @@
   "redirects": [
     {
       "source": "/Mike-Ridley-Auto-Campaign-Performance-Since-Launch-11-05-26.html",
-      "destination": "/Mike-Ridley-Auto-Campaign-Performance-Since-Launch-11-12-26.html",
+      "destination": "/Mike-Ridley-Auto-Campaign-Performance-Since-Launch-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-Auto-Campaign-Performance-Since-Launch-11-05-26",
-      "destination": "/Mike-Ridley-Auto-Campaign-Performance-Since-Launch-11-12-26",
+      "destination": "/Mike-Ridley-Auto-Campaign-Performance-Since-Launch-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-Campaign-Overview-Since-Launch-11-05-26.html",
-      "destination": "/Mike-Ridley-Campaign-Overview-Since-Launch-11-12-26.html",
+      "destination": "/Mike-Ridley-Campaign-Overview-Since-Launch-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-Campaign-Overview-Since-Launch-11-05-26",
-      "destination": "/Mike-Ridley-Campaign-Overview-Since-Launch-11-12-26",
+      "destination": "/Mike-Ridley-Campaign-Overview-Since-Launch-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-Home-Campaign-Performance-Since-Launch-11-05-26.html",
-      "destination": "/Mike-Ridley-Home-Campaign-Performance-Since-Launch-11-12-26.html",
+      "destination": "/Mike-Ridley-Home-Campaign-Performance-Since-Launch-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-Home-Campaign-Performance-Since-Launch-11-05-26",
-      "destination": "/Mike-Ridley-Home-Campaign-Performance-Since-Launch-11-12-26",
+      "destination": "/Mike-Ridley-Home-Campaign-Performance-Since-Launch-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-Inbound-Call-Review-11-05-26.html",
-      "destination": "/Mike-Ridley-Inbound-Call-Review-11-12-26.html",
+      "destination": "/Mike-Ridley-Inbound-Call-Review-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-Inbound-Call-Review-11-05-26",
-      "destination": "/Mike-Ridley-Inbound-Call-Review-11-12-26",
+      "destination": "/Mike-Ridley-Inbound-Call-Review-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-Lead-to-Sale-Gap-Analysis-11-05-26.html",
-      "destination": "/Mike-Ridley-Lead-to-Sale-Gap-Analysis-11-12-26.html",
+      "destination": "/Mike-Ridley-Lead-to-Sale-Gap-Analysis-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-Lead-to-Sale-Gap-Analysis-11-05-26",
-      "destination": "/Mike-Ridley-Lead-to-Sale-Gap-Analysis-11-12-26",
+      "destination": "/Mike-Ridley-Lead-to-Sale-Gap-Analysis-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-Monthly-Sales-by-Source-11-05-26.html",
-      "destination": "/Mike-Ridley-Monthly-Sales-by-Source-11-12-26.html",
+      "destination": "/Mike-Ridley-Monthly-Sales-by-Source-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-Monthly-Sales-by-Source-11-05-26",
-      "destination": "/Mike-Ridley-Monthly-Sales-by-Source-11-12-26",
+      "destination": "/Mike-Ridley-Monthly-Sales-by-Source-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-Producer-Pipeline-11-05-26.html",
-      "destination": "/Mike-Ridley-Producer-Pipeline-11-12-26.html",
+      "destination": "/Mike-Ridley-Producer-Pipeline-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-Producer-Pipeline-11-05-26",
-      "destination": "/Mike-Ridley-Producer-Pipeline-11-12-26",
+      "destination": "/Mike-Ridley-Producer-Pipeline-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-Source-ZIP-Sales-11-05-26.html",
-      "destination": "/Mike-Ridley-Source-ZIP-Sales-11-12-26.html",
+      "destination": "/Mike-Ridley-Source-ZIP-Sales-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-Source-ZIP-Sales-11-05-26",
-      "destination": "/Mike-Ridley-Source-ZIP-Sales-11-12-26",
+      "destination": "/Mike-Ridley-Source-ZIP-Sales-11-18-26",
       "permanent": true
     },
     {
       "source": "/Mike-Ridley-ZIP-Sales-11-05-26.csv",
-      "destination": "/Mike-Ridley-ZIP-Sales-11-12-26.csv",
+      "destination": "/Mike-Ridley-ZIP-Sales-11-18-26.csv",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Auto-Campaign-Performance-Since-Launch-11-12-26.html",
+      "destination": "/Mike-Ridley-Auto-Campaign-Performance-Since-Launch-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Auto-Campaign-Performance-Since-Launch-11-12-26",
+      "destination": "/Mike-Ridley-Auto-Campaign-Performance-Since-Launch-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Campaign-Overview-Since-Launch-11-12-26.html",
+      "destination": "/Mike-Ridley-Campaign-Overview-Since-Launch-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Campaign-Overview-Since-Launch-11-12-26",
+      "destination": "/Mike-Ridley-Campaign-Overview-Since-Launch-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Home-Campaign-Performance-Since-Launch-11-12-26.html",
+      "destination": "/Mike-Ridley-Home-Campaign-Performance-Since-Launch-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Home-Campaign-Performance-Since-Launch-11-12-26",
+      "destination": "/Mike-Ridley-Home-Campaign-Performance-Since-Launch-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Inbound-Call-Review-11-12-26.html",
+      "destination": "/Mike-Ridley-Inbound-Call-Review-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Inbound-Call-Review-11-12-26",
+      "destination": "/Mike-Ridley-Inbound-Call-Review-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Lead-to-Sale-Gap-Analysis-11-12-26.html",
+      "destination": "/Mike-Ridley-Lead-to-Sale-Gap-Analysis-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Lead-to-Sale-Gap-Analysis-11-12-26",
+      "destination": "/Mike-Ridley-Lead-to-Sale-Gap-Analysis-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Monthly-Sales-by-Source-11-12-26.html",
+      "destination": "/Mike-Ridley-Monthly-Sales-by-Source-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Monthly-Sales-by-Source-11-12-26",
+      "destination": "/Mike-Ridley-Monthly-Sales-by-Source-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Producer-Pipeline-11-12-26.html",
+      "destination": "/Mike-Ridley-Producer-Pipeline-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Producer-Pipeline-11-12-26",
+      "destination": "/Mike-Ridley-Producer-Pipeline-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Source-ZIP-Sales-11-12-26.html",
+      "destination": "/Mike-Ridley-Source-ZIP-Sales-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-Source-ZIP-Sales-11-12-26",
+      "destination": "/Mike-Ridley-Source-ZIP-Sales-11-18-26",
+      "permanent": true
+    },
+    {
+      "source": "/Mike-Ridley-ZIP-Sales-11-12-26.csv",
+      "destination": "/Mike-Ridley-ZIP-Sales-11-18-26.csv",
       "permanent": true
     }
   ],

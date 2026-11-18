@@ -14,8 +14,11 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 76104,TX,Tarrant,Dallas-Fort Worth,Fort Worth,4,3,1,0,1,0,1,0,0,0,0,0,0,0,0,1,0,1,0,2,2,2,1,1,1,1,2,2
 75287,TX,Collin,Dallas-Fort Worth,Dallas,3,1,2,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,2,2,0,2,1,1,2,0,0
 76249,TX,Denton,Dallas-Fort Worth,Krum,2,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,1,0,1,1,1,1,0,0
+77578,TX,Brazoria,Houston & Gulf Coast,Manvel,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,1,1,1,2,0,0
 78634,TX,Williamson,Austin & Central Texas,Hutto,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,1,1,2,0,0
+78727,TX,Travis,Austin & Central Texas,Austin,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,1,1,1,3,0,0
 78942,TX,Lee,Austin & Central Texas,Giddings,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,1,1,1,2,0,0
+79316,TX,Terry,West Texas & Panhandle,Brownfield,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,1,1,1,2,0,0
 75115,TX,Dallas,Dallas-Fort Worth,Desoto,13,7,6,1,0,1,2,1,0,1,0,0,0,2,1,2,1,1,0,6,6,0,6,4,0,0,1,1
 75126,TX,Kaufman,Dallas-Fort Worth,Forney,12,6,6,2,1,1,1,0,0,0,0,0,0,2,1,2,1,1,0,8,5,1,5,3,0,0,1,1
 76028,TX,Johnson,Dallas-Fort Worth,Burleson,11,6,5,4,1,0,1,2,0,0,1,0,0,0,0,0,0,1,1,6,6,1,5,3,0,0,0,0
@@ -53,10 +56,10 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 75248,TX,Dallas,Dallas-Fort Worth,Dallas,9,5,4,0,2,3,1,0,0,0,0,0,0,0,1,0,2,0,0,5,4,2,2,1,0,0,0,0
 75056,TX,Denton,Dallas-Fort Worth,The Colony,8,3,5,1,2,2,1,1,0,0,0,0,0,0,0,1,0,0,0,5,4,1,3,1,0,0,0,0
 75062,TX,Dallas,Dallas-Fort Worth,Irving,8,3,5,0,1,0,3,1,0,0,0,0,1,1,0,0,0,1,0,6,4,3,2,1,0,0,1,1
+75071,TX,Collin,Dallas-Fort Worth,Mckinney,8,5,3,0,2,1,1,0,0,0,0,0,0,1,0,0,1,1,1,6,3,1,3,1,0,0,1,1
 75119,TX,Ellis,Dallas-Fort Worth,Ennis,8,4,4,0,0,1,0,1,0,0,0,0,0,0,2,0,1,3,0,5,2,0,2,1,0,0,1,1
 75007,TX,Denton,Dallas-Fort Worth,Carrollton,7,3,4,0,0,0,0,0,1,0,0,1,1,1,1,1,1,0,0,4,1,0,1,1,0,0,0,0
 75038,TX,Dallas,Dallas-Fort Worth,Irving,7,7,0,2,1,1,1,0,0,0,0,0,0,1,0,1,0,0,0,1,6,4,2,1,0,0,0,0
-75071,TX,Collin,Dallas-Fort Worth,Mckinney,7,4,3,0,2,1,1,0,0,0,0,0,0,1,0,0,1,1,0,5,3,1,3,1,0,0,1,1
 76053,TX,Tarrant,Dallas-Fort Worth,Hurst,7,2,5,1,2,1,0,1,0,0,0,0,0,0,0,1,1,0,0,6,5,2,3,1,0,0,1,1
 76119,TX,Tarrant,Dallas-Fort Worth,Fort Worth,7,6,1,1,0,1,2,0,0,0,1,0,0,0,0,2,0,0,0,2,3,2,1,1,0,0,0,0
 75070,TX,Collin,Dallas-Fort Worth,Mckinney,6,1,5,0,0,1,1,0,0,0,2,0,0,0,1,0,1,0,0,5,2,1,1,1,0,0,0,0
@@ -67,6 +70,7 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 78233,TX,Bexar,San Antonio & South Texas,San Antonio,6,1,5,0,1,0,2,0,1,0,0,0,0,0,0,1,0,1,0,5,3,1,2,1,0,0,0,0
 79924,TX,El Paso,West Texas & Panhandle,El Paso,6,0,6,0,0,0,1,1,0,0,1,1,0,0,0,0,2,0,0,6,2,1,1,1,0,0,1,1
 75024,TX,Collin,Dallas-Fort Worth,Plano,5,3,2,1,0,1,1,0,0,1,0,0,0,0,0,0,1,0,0,2,5,3,2,1,0,0,0,0
+75032,TX,Rockwall,Dallas-Fort Worth,Rockwall,5,2,3,1,1,0,1,0,0,0,0,0,0,0,0,0,1,0,1,4,3,2,1,1,0,0,0,0
 75165,TX,Ellis,Dallas-Fort Worth,Waxahachie,5,2,3,1,0,1,0,1,0,0,0,0,0,0,1,0,1,0,0,3,2,1,1,1,0,0,0,0
 75211,TX,Dallas,Dallas-Fort Worth,Dallas,5,3,2,0,0,0,1,0,0,0,1,1,1,0,1,0,0,0,0,3,2,0,1,1,0,0,0,0
 75234,TX,Dallas,Dallas-Fort Worth,Dallas,5,2,3,1,0,1,0,0,1,0,0,0,0,0,0,2,0,0,0,4,2,0,2,1,0,0,0,0
@@ -74,7 +78,7 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 75702,TX,Smith,East Texas,Tyler,5,4,1,0,1,0,0,0,0,0,0,0,0,0,0,1,2,1,0,1,2,0,2,1,0,0,0,0
 76063,TX,Tarrant,Dallas-Fort Worth,Mansfield,5,2,3,0,1,0,2,0,0,0,0,0,0,2,0,0,0,0,0,3,2,0,2,1,0,0,1,2
 79720,TX,Howard,West Texas & Panhandle,Big Spring,5,3,2,0,0,0,0,0,0,0,0,0,0,0,1,1,1,2,0,4,1,0,1,1,0,0,0,0
-75032,TX,Rockwall,Dallas-Fort Worth,Rockwall,4,2,2,1,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,3,3,2,1,1,0,0,0,0
+79927,TX,El Paso,West Texas & Panhandle,El Paso,5,1,4,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,1,4,2,0,2,1,0,0,0,0
 75080,TX,Dallas,Dallas-Fort Worth,Richardson,4,1,3,0,0,0,1,0,0,1,0,1,0,0,0,1,0,0,0,3,4,3,1,1,0,0,0,0
 75137,TX,Dallas,Dallas-Fort Worth,Duncanville,4,1,3,0,0,1,0,0,0,0,0,1,0,0,1,0,1,0,0,4,2,0,1,1,0,0,0,0
 75249,TX,Dallas,Dallas-Fort Worth,Dallas,4,0,4,0,1,1,0,0,0,0,0,1,0,0,1,0,0,0,0,4,3,2,1,1,0,0,0,0
@@ -85,7 +89,6 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 76134,TX,Tarrant,Dallas-Fort Worth,Fort Worth,4,1,3,1,0,0,0,2,0,0,0,0,0,0,0,0,0,1,0,3,2,0,1,1,0,0,0,0
 76542,TX,Bell,Austin & Central Texas,Killeen,4,2,2,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,1,2,1,0,1,1,0,0,0,0
 78644,TX,Caldwell,Austin & Central Texas,Lockhart,4,1,3,0,0,0,0,0,0,0,1,0,0,0,0,1,1,1,0,4,1,0,1,1,0,0,0,0
-79927,TX,El Paso,West Texas & Panhandle,El Paso,4,0,4,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,4,2,0,2,1,0,0,0,0
 75013,TX,Collin,Dallas-Fort Worth,Allen,3,0,3,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,3,1,0,1,1,0,0,0,0
 75075,TX,Collin,Dallas-Fort Worth,Plano,3,1,2,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,1,0,1,1,0,0,0,0
 75401,TX,Hunt,Dallas-Fort Worth,Greenville,3,1,2,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,2,2,1,1,1,0,0,0,0
@@ -136,11 +139,12 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 78760,TX,Travis,Austin & Central Texas,Austin,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,1,1,0,0,0,0
 78837,TX,Val Verde,San Antonio & South Texas,Comstock,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,1,1,0,0,0,0
 79007,TX,Hutchinson,West Texas & Panhandle,Borger,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,1,0,0,0,0
+79110,TX,Randall,West Texas & Panhandle,Amarillo,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,1,1
 79766,TX,Ector,West Texas & Panhandle,Odessa,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,1,1,0,0,0,0
-76179,TX,Tarrant,Dallas-Fort Worth,Fort Worth,11,3,8,0,0,0,4,0,1,0,0,0,0,0,0,0,1,4,1,8,1,3,0,0,0,0,2,3
+76179,TX,Tarrant,Dallas-Fort Worth,Fort Worth,13,3,10,0,0,0,4,0,1,0,0,0,0,0,0,0,1,4,3,10,1,3,0,0,0,0,2,3
+76033,TX,Johnson,Dallas-Fort Worth,Cleburne,11,3,8,1,2,0,1,1,0,0,0,0,1,0,0,1,1,2,1,9,4,4,0,0,0,0,0,0
 75089,TX,Dallas,Dallas-Fort Worth,Rowlett,10,2,8,1,1,2,1,1,1,1,0,0,0,0,0,0,2,0,0,9,5,3,2,0,0,0,0,0
 75150,TX,Dallas,Dallas-Fort Worth,Mesquite,10,5,5,2,1,1,1,0,0,0,0,1,0,2,0,1,1,0,0,5,6,5,0,0,0,0,0,0
-76033,TX,Johnson,Dallas-Fort Worth,Cleburne,10,2,8,1,2,0,1,1,0,0,0,0,1,0,0,1,1,2,0,8,4,4,0,0,0,0,0,0
 75061,TX,Dallas,Dallas-Fort Worth,Irving,9,2,7,1,0,1,2,1,0,0,0,0,0,0,0,1,2,1,0,8,3,3,0,0,0,0,0,0
 75104,TX,Dallas,Dallas-Fort Worth,Cedar Hill,9,3,6,0,1,2,1,2,0,0,0,0,0,1,0,1,1,0,0,7,4,2,2,0,0,0,0,0
 76903,TX,Tom Green,West Texas & Panhandle,San Angelo,9,6,3,0,0,0,0,0,0,0,0,0,0,0,1,5,0,1,2,5,0,0,0,0,0,0,0,0
@@ -148,6 +152,7 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 76108,TX,Tarrant,Dallas-Fort Worth,Fort Worth,8,1,7,0,0,0,1,2,0,0,0,0,0,1,0,2,0,2,0,7,1,1,0,0,0,0,0,0
 75228,TX,Dallas,Dallas-Fort Worth,Dallas,7,4,3,1,2,0,0,2,0,0,0,0,0,1,0,0,0,1,0,4,3,2,1,0,0,0,0,0
 75253,TX,Dallas,Dallas-Fort Worth,Dallas,7,0,7,0,0,1,0,0,1,1,0,0,0,0,1,1,1,0,1,7,2,2,0,0,0,0,0,0
+78245,TX,Bexar,San Antonio & South Texas,San Antonio,7,3,4,0,0,0,0,0,0,0,0,0,0,0,0,1,4,1,1,5,0,0,0,0,0,0,0,0
 79938,TX,El Paso,West Texas & Panhandle,El Paso,7,0,7,1,2,1,1,1,0,0,1,0,0,0,0,0,0,0,0,7,6,5,1,0,0,0,0,0
 75044,TX,Dallas,Dallas-Fort Worth,Garland,6,3,3,0,0,2,0,1,0,0,0,0,0,0,2,0,1,0,0,4,1,1,0,0,0,0,0,0
 75069,TX,Collin,Dallas-Fort Worth,Mckinney,6,5,1,0,1,0,1,0,0,0,0,0,1,0,1,0,1,0,1,2,1,1,0,0,0,0,0,0
@@ -160,43 +165,47 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 76117,TX,Tarrant,Dallas-Fort Worth,Haltom City,6,3,3,1,0,0,2,0,0,0,1,0,0,0,0,1,1,0,0,3,4,3,1,0,0,0,0,0
 76131,TX,Tarrant,Dallas-Fort Worth,Fort Worth,6,0,6,1,0,0,0,0,1,1,0,0,0,0,0,0,1,1,1,6,2,2,0,0,0,0,0,0
 76140,TX,Tarrant,Dallas-Fort Worth,Fort Worth,6,3,3,0,1,1,1,2,0,0,0,0,0,0,0,0,0,1,0,5,4,2,2,0,0,0,1,1
-78245,TX,Bexar,San Antonio & South Texas,San Antonio,6,3,3,0,0,0,0,0,0,0,0,0,0,0,0,1,4,1,0,4,0,0,0,0,0,0,0,0
+76262,TX,Denton,Dallas-Fort Worth,Roanoke,6,1,5,0,0,0,2,2,0,0,0,0,0,0,1,0,0,0,1,5,1,1,0,0,0,0,0,0
 75028,TX,Denton,Dallas-Fort Worth,Flower Mound,5,0,5,0,0,0,0,3,1,0,0,0,0,0,0,0,1,0,0,5,2,2,0,0,0,0,0,0
 75078,TX,Collin,Dallas-Fort Worth,Prosper,5,2,3,3,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,4,4,2,2,0,0,0,0,0
 75159,TX,Dallas,Dallas-Fort Worth,Seagoville,5,0,5,1,2,0,0,0,0,0,0,0,0,0,0,0,2,0,0,5,3,0,2,0,0,0,0,0
 75212,TX,Dallas,Dallas-Fort Worth,Dallas,5,4,1,0,1,0,0,0,0,0,0,0,0,1,1,1,0,0,1,3,1,3,0,0,0,0,2,2
 75224,TX,Dallas,Dallas-Fort Worth,Dallas,5,1,4,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,4,4,3,1,0,0,0,0,0
+75454,TX,Collin,Dallas-Fort Worth,Melissa,5,2,3,0,2,0,1,1,0,0,0,0,0,0,0,0,0,0,1,5,3,1,2,0,0,0,0,0
 75644,TX,Upshur,East Texas,Gilmer,5,1,4,1,1,0,0,2,0,0,0,0,0,0,0,0,1,0,0,4,3,1,2,0,0,0,0,0
 76082,TX,Parker,Dallas-Fort Worth,Springtown,5,2,3,0,0,0,0,2,0,0,0,0,1,0,0,0,0,2,0,4,0,1,0,0,0,0,1,1
 76180,TX,Tarrant,Dallas-Fort Worth,Fort Worth,5,2,3,0,1,0,0,0,0,0,0,0,0,2,0,1,1,0,0,3,1,0,1,0,0,0,0,0
-76262,TX,Denton,Dallas-Fort Worth,Roanoke,5,1,4,0,0,0,2,2,0,0,0,0,0,0,1,0,0,0,0,4,1,1,0,0,0,0,0,0
 77845,TX,Brazos,Austin & Central Texas,College Station,5,2,3,1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,3,1,1,0,0,0,0,0,0
 78130,TX,Comal,San Antonio & South Texas,New Braunfels,5,3,2,0,0,0,0,0,0,0,0,2,0,0,0,0,0,3,0,3,1,1,0,0,0,0,0,0
+79423,TX,Lubbock,West Texas & Panhandle,Lubbock,5,1,4,0,0,0,0,0,0,0,0,0,0,0,2,0,1,1,1,4,0,0,0,0,0,0,0,0
 79915,TX,El Paso,West Texas & Panhandle,El Paso,5,0,5,0,0,0,2,2,0,0,0,0,0,1,0,0,0,0,0,5,3,1,1,0,0,0,1,1
 79934,TX,El Paso,West Texas & Panhandle,El Paso,5,1,4,0,0,0,0,2,0,0,0,0,0,0,0,1,2,0,0,5,0,0,0,0,0,0,0,0
 75006,TX,Dallas,Dallas-Fort Worth,Carrollton,4,1,3,1,0,0,1,2,0,0,0,0,0,0,0,0,0,0,0,3,2,2,0,0,0,0,0,0
 75025,TX,Collin,Dallas-Fort Worth,Plano,4,2,2,0,1,0,0,1,0,0,0,0,1,0,1,0,0,0,0,2,2,0,2,0,0,0,0,0
 75074,TX,Collin,Dallas-Fort Worth,Plano,4,1,3,1,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,3,1,1,0,0,0,0,0,0
 75181,TX,Dallas,Dallas-Fort Worth,Mesquite,4,1,3,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,4,2,2,0,0,0,0,1,1
-75454,TX,Collin,Dallas-Fort Worth,Melissa,4,1,3,0,2,0,1,1,0,0,0,0,0,0,0,0,0,0,0,4,3,1,2,0,0,0,0,0
+75252,TX,Collin,Dallas-Fort Worth,Dallas,4,3,1,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,1,2,0,0,0,0,0,0,0,0
 75605,TX,Gregg,East Texas,Longview,4,0,4,0,0,0,1,1,0,0,0,0,0,0,1,0,1,0,0,4,1,0,1,0,0,0,0,0
 76013,TX,Tarrant,Dallas-Fort Worth,Arlington,4,2,2,0,1,0,0,0,1,0,0,0,0,0,0,0,2,0,0,2,1,1,0,0,0,0,0,0
 76017,TX,Tarrant,Dallas-Fort Worth,Arlington,4,1,3,1,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,3,2,3,0,0,0,0,1,1
+76021,TX,Tarrant,Dallas-Fort Worth,Bedford,4,3,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,1,2,1,1,0,0,0,1,5
 76036,TX,Tarrant,Dallas-Fort Worth,Crowley,4,1,3,0,1,0,0,1,0,0,0,0,0,0,0,0,0,2,0,3,1,0,1,0,0,0,1,1
 76111,TX,Tarrant,Dallas-Fort Worth,Fort Worth,4,3,1,2,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,3,1,2,0,0,0,1,1
 76114,TX,Tarrant,Dallas-Fort Worth,Fort Worth,4,3,1,0,0,1,0,0,0,0,0,0,0,1,0,0,1,1,0,2,1,1,1,0,0,0,1,1
 76118,TX,Tarrant,Dallas-Fort Worth,Richland Hills,4,2,2,1,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,4,3,2,1,0,0,0,1,2
 76123,TX,Tarrant,Dallas-Fort Worth,Fort Worth,4,1,3,0,1,0,0,0,2,0,0,0,0,0,0,0,1,0,0,3,1,0,1,0,0,0,1,1
 76148,TX,Tarrant,Dallas-Fort Worth,North Richland Hills,4,1,3,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,4,3,3,0,0,0,0,0,0
+76240,TX,Cooke,Dallas-Fort Worth,Gainesville,4,3,1,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,1,2,0,0,0,0,0,0,0,0
 76504,TX,Bell,Austin & Central Texas,Temple,4,2,2,0,0,0,0,0,0,0,0,0,0,0,1,0,2,1,0,2,0,0,0,0,0,0,0,0
+78155,TX,Guadalupe,San Antonio & South Texas,Seguin,4,2,2,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,1,3,0,0,0,0,0,0,0,0
 78251,TX,Bexar,San Antonio & South Texas,San Antonio,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,0,0,0,0
 79109,TX,Randall,West Texas & Panhandle,Amarillo,4,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,2,0,0,0,0,0,0,0,0
-79423,TX,Lubbock,West Texas & Panhandle,Lubbock,4,1,3,0,0,0,0,0,0,0,0,0,0,0,2,0,1,1,0,3,0,0,0,0,0,0,0,0
 79603,TX,Taylor,West Texas & Panhandle,Abilene,4,2,2,0,0,0,0,0,0,0,0,0,0,0,2,0,0,1,1,3,0,0,0,0,0,0,0,0
 79705,TX,Midland,West Texas & Panhandle,Midland,4,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,4,0,0,0,0,0,0,0,0
 79907,TX,El Paso,West Texas & Panhandle,El Paso,4,0,4,0,2,0,1,1,0,0,0,0,0,0,0,0,0,0,0,4,3,2,1,0,0,0,1,1
 75010,TX,Denton,Dallas-Fort Worth,Carrollton,3,0,3,0,0,0,1,0,0,0,0,0,0,0,0,0,2,0,0,3,1,0,1,0,0,0,0,0
 75041,TX,Dallas,Dallas-Fort Worth,Garland,3,1,2,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,2,1,1,0,0,0,0,0,0
+75048,TX,Dallas,Dallas-Fort Worth,Sachse,3,2,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,2,0,0,0,0,0,0,0,0
 75050,TX,Dallas,Dallas-Fort Worth,Grand Prairie,3,1,2,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,2,2,0,0,0,0,0,0
 75088,TX,Dallas,Dallas-Fort Worth,Rowlett,3,1,2,0,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0,3,1,1,0,0,0,0,0,0
 75092,TX,Grayson,Dallas-Fort Worth,Knollwood,3,0,3,0,0,0,0,2,0,0,0,0,0,0,0,1,0,0,0,3,2,2,0,0,0,0,0,0
@@ -205,7 +214,6 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 75204,TX,Dallas,Dallas-Fort Worth,Dallas,3,1,2,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,2,2,1,1,0,0,0,0,0
 75208,TX,Dallas,Dallas-Fort Worth,Dallas,3,1,2,0,0,2,0,0,0,0,0,0,1,0,0,0,0,0,0,2,2,2,0,0,0,0,0,0
 75219,TX,Dallas,Dallas-Fort Worth,Dallas,3,3,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,2,2,0,0,0,0,0,0
-75252,TX,Collin,Dallas-Fort Worth,Dallas,3,2,1,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0
 75491,TX,Grayson,Dallas-Fort Worth,Whitewright,3,1,2,1,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,3,1,1,1,0,0,0,1,1
 75652,TX,Rusk,East Texas,Henderson,3,2,1,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,3,0,0,0,0,0,0,0,0
 75766,TX,Cherokee,East Texas,Jacksonville,3,0,3,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,3,0,0,0,0,0,0,0,0
@@ -213,7 +221,6 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 75935,TX,Shelby,East Texas,Center,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,2,0,0,0,0,0,0,0,0
 76012,TX,Tarrant,Dallas-Fort Worth,Arlington,3,2,1,0,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,2,1,1,0,0,0,0,0,0
 76016,TX,Tarrant,Dallas-Fort Worth,Arlington,3,1,2,0,0,0,2,1,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0
-76021,TX,Tarrant,Dallas-Fort Worth,Bedford,3,2,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,2,1,1,0,0,0,1,5
 76052,TX,Tarrant,Dallas-Fort Worth,Haslet,3,1,2,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,2,2,1,1,0,0,0,0,0
 76067,TX,Palo Pinto,West Texas & Panhandle,Mineral Wells,3,1,2,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,2,2,1,1,0,0,0,0,0
 76073,TX,Wise,Dallas-Fort Worth,Paradise,3,1,2,0,0,0,0,2,0,0,0,0,0,0,0,0,0,1,0,2,0,0,0,0,0,0,0,0
@@ -222,7 +229,6 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 76087,TX,Parker,Dallas-Fort Worth,Weatherford,3,1,2,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,2,0,1,0,0,0,0,1,1
 76182,TX,Tarrant,Dallas-Fort Worth,North Richland Hills,3,1,2,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,2,1,1,0,0,0,0,0,0
 76234,TX,Wise,Dallas-Fort Worth,Decatur,3,2,1,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
-76240,TX,Cooke,Dallas-Fort Worth,Gainesville,3,2,1,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,1,0,0,0,0,0,0,0,0
 76248,TX,Tarrant,Dallas-Fort Worth,Keller,3,1,2,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,2,1,0,1,0,0,0,0,0
 76258,TX,Denton,Dallas-Fort Worth,Pilot Point,3,2,1,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,1,1,1,0,0,0,0,0,0
 76522,TX,Coryell,Austin & Central Texas,Copperas Cove,3,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,2,0,0,0,0,0,0,0,0
@@ -233,20 +239,20 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 77803,TX,Brazos,Austin & Central Texas,Bryan,3,1,2,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,0,2,0,0,0,0,0,0,0,0
 78028,TX,Kerr,San Antonio & South Texas,Kerrville,3,0,3,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,0,3,1,1,0,0,0,0,0,0
 78061,TX,Frio,San Antonio & South Texas,Pearsall,3,3,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,2,1,2,0,0,0,0,1,1
-78155,TX,Guadalupe,San Antonio & South Texas,Seguin,3,2,1,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,2,0,0,0,0,0,0,0,0
 78201,TX,Bexar,San Antonio & South Texas,San Antonio,3,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,1,0,0,0,0,0,0,0,0
 78210,TX,Bexar,San Antonio & South Texas,San Antonio,3,2,1,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,2,0,0,0,0,0,0,0,0
 78214,TX,Bexar,San Antonio & South Texas,San Antonio,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,1,0,0,0,0,0,0,0,0
 78216,TX,Bexar,San Antonio & South Texas,San Antonio,3,2,1,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0,1,1,1,0,0,0,0,0,0
 78221,TX,Bexar,San Antonio & South Texas,San Antonio,3,1,2,0,0,0,0,0,0,0,0,0,0,0,0,1,0,2,0,2,0,0,0,0,0,0,0,0
+78227,TX,Bexar,San Antonio & South Texas,San Antonio,3,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,0,0,0,0,0,0,0,0
 78641,TX,Williamson,Austin & Central Texas,Leander,3,1,2,0,0,0,0,0,0,0,0,0,0,0,0,1,0,2,0,2,0,0,0,0,0,0,0,0
+78660,TX,Travis,Austin & Central Texas,Pflugerville,3,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,2,0,0,0,0,0,0,0,0
 78666,TX,Hays,Austin & Central Texas,San Marcos,3,2,1,0,0,0,0,0,0,0,0,0,0,1,0,2,0,0,0,1,0,0,0,0,0,0,0,0
 78834,TX,Dimmit,San Antonio & South Texas,Carrizo Springs,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,1,0,0,0,0,0,0,0,0
 79407,TX,Lubbock,West Texas & Panhandle,Lubbock,3,1,2,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,2,1,1,0,0,0,0,0,0
 79905,TX,El Paso,West Texas & Panhandle,El Paso,3,1,2,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,3,1,1,0,0,0,0,0,0
 79928,TX,El Paso,West Texas & Panhandle,Socorro,3,0,3,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,3,1,0,1,0,0,0,0,0
 75021,TX,Grayson,Dallas-Fort Worth,Denison,2,1,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,2,0,0,0,0,0,0,0,0
-75048,TX,Dallas,Dallas-Fort Worth,Sachse,2,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
 75087,TX,Rockwall,Dallas-Fort Worth,Rockwall,2,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,2,2,2,0,0,0,0,0,0
 75103,TX,Van Zandt,East Texas,Canton,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0
 75110,TX,Navarro,Dallas-Fort Worth,Corsicana,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0
@@ -267,6 +273,7 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 75650,TX,Harrison,East Texas,Hallsville,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,1,0,0,0,0,0,0,0,0
 75706,TX,Smith,East Texas,Tyler,2,0,2,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,2,1,1,0,0,0,0,0,0
 75754,TX,Van Zandt,East Texas,Ben Wheeler,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,0,0,0,0,0,0,0
+75901,TX,Angelina,East Texas,Lufkin,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0
 75964,TX,Nacogdoches,East Texas,Nacogdoches,2,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,2,1,0,1,0,0,0,0,0
 75965,TX,Nacogdoches,East Texas,Nacogdoches,2,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,2,2,0,0,0,0,0,0
 75975,TX,Shelby,East Texas,Timpson,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0
@@ -302,16 +309,15 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 78218,TX,Bexar,San Antonio & South Texas,San Antonio,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0
 78220,TX,Bexar,San Antonio & South Texas,San Antonio,2,1,1,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,2,0,0,0,0,0,0,0,0
 78223,TX,Bexar,San Antonio & South Texas,San Antonio,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,2,0,1,0,0,0,0,1,1
-78227,TX,Bexar,San Antonio & South Texas,San Antonio,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
 78229,TX,Bexar,San Antonio & South Texas,San Antonio,2,2,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
 78249,TX,Bexar,San Antonio & South Texas,San Antonio,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0,1,1
 78250,TX,Bexar,San Antonio & South Texas,San Antonio,2,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,2,0,0,0,0,0,0,0,0
+78261,TX,Bexar,San Antonio & South Texas,San Antonio,2,0,2,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,2,1,1,0,0,0,0,0,0
 78602,TX,Bastrop,Austin & Central Texas,Bastrop,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,2,0,0,0,0,0,0,0,0
 78611,TX,Burnet,Austin & Central Texas,Burnet,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,2,0,0,0,0,0,0,0,0
 78613,TX,Williamson,Austin & Central Texas,Cedar Park,2,1,1,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,0,0,0
 78624,TX,Gillespie,Austin & Central Texas,Fredericksburg,2,2,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
 78653,TX,Travis,Austin & Central Texas,Manor,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,1,0,0,0,0,0,0,0,0
-78660,TX,Travis,Austin & Central Texas,Pflugerville,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,1,0,0,0,0,0,0,0,0
 78664,TX,Williamson,Austin & Central Texas,Round Rock,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0
 78681,TX,Williamson,Austin & Central Texas,Round Rock,2,1,1,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,0,0,0
 78728,TX,Travis,Austin & Central Texas,Austin,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0
@@ -320,7 +326,10 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 78839,TX,Zavala,San Antonio & South Texas,Crystal City,2,1,1,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,1,0,0,0,0,0,0,0,0
 79065,TX,Gray,West Texas & Panhandle,Pampa,2,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,2,1,1,0,0,0,0,0,0
 79068,TX,Carson,West Texas & Panhandle,Panhandle,2,0,2,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,2,0,0,0,0,0,0,0,0
+79070,TX,Ochiltree,West Texas & Panhandle,Perryton,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,2,0,0,0,0,0,0,0,0
+79108,TX,Potter,West Texas & Panhandle,Amarillo,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,0,1,1
 79357,TX,Crosby,West Texas & Panhandle,Ralls,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,2,0,0,0,0,0,0,0,0
+79403,TX,Lubbock,West Texas & Panhandle,Lubbock,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,1,0,0,0,0,1,1
 79416,TX,Lubbock,West Texas & Panhandle,Lubbock,2,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0
 79536,TX,Taylor,West Texas & Panhandle,Merkel,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0
 79549,TX,Scurry,West Texas & Panhandle,Snyder,2,2,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0
@@ -363,6 +372,7 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 75459,TX,Grayson,Dallas-Fort Worth,Howe,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0
 75479,TX,Fannin,Dallas-Fort Worth,Savoy,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
 75482,TX,Hopkins,East Texas,Sulphur Springs,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+75497,TX,Wood,East Texas,Yantis,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
 75561,TX,Bowie,East Texas,Hooks,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
 75563,TX,Cass,East Texas,Linden,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
 75567,TX,Bowie,East Texas,Maud,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0
@@ -388,7 +398,6 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 75789,TX,Smith,East Texas,Troup,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
 75835,TX,Houston,East Texas,Crockett,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 75844,TX,Houston,East Texas,Grapeland,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
-75901,TX,Angelina,East Texas,Lufkin,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
 75925,TX,Cherokee,East Texas,Alto,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 75948,TX,Sabine,East Texas,Hemphill,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0
 75949,TX,Angelina,East Texas,Huntington,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
@@ -457,9 +466,9 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 77043,TX,Harris,Houston & Gulf Coast,Houston,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
 77079,TX,Harris,Houston & Gulf Coast,Houston,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 77478,TX,Fort Bend,Houston & Gulf Coast,Sugar Land,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+77480,TX,Brazoria,Houston & Gulf Coast,Sweeny,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
 77530,TX,Harris,Houston & Gulf Coast,Channelview,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
 77577,TX,Brazoria,Houston & Gulf Coast,Liverpool,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-77578,TX,Brazoria,Houston & Gulf Coast,Manvel,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
 77801,TX,Brazos,Austin & Central Texas,Bryan,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
 77808,TX,Brazos,Austin & Central Texas,Bryan,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 77833,TX,Washington,Austin & Central Texas,Brenham,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
@@ -469,6 +478,7 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 78017,TX,Frio,San Antonio & South Texas,Dilley,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0
 78045,TX,Webb,San Antonio & South Texas,Laredo,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 78059,TX,Medina,San Antonio & South Texas,Natalia,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+78070,TX,Comal,San Antonio & South Texas,Spring Branch,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
 78101,TX,Bexar,San Antonio & South Texas,Adkins,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 78112,TX,Bexar,San Antonio & South Texas,Elmendorf,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
 78114,TX,Wilson,San Antonio & South Texas,Floresville,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
@@ -490,7 +500,6 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 78257,TX,Bexar,San Antonio & South Texas,San Antonio,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0
 78259,TX,Bexar,San Antonio & South Texas,San Antonio,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 78260,TX,Bexar,San Antonio & South Texas,San Antonio,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0
-78261,TX,Bexar,San Antonio & South Texas,San Antonio,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0
 78410,TX,Nueces,San Antonio & South Texas,Corpus Christi,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0
 78414,TX,Nueces,San Antonio & South Texas,Corpus Christi,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0
 78605,TX,Burnet,Austin & Central Texas,Bertram,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0
@@ -508,7 +517,6 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 78717,TX,Williamson,Austin & Central Texas,Austin,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1,1
 78724,TX,Travis,Austin & Central Texas,Austin,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
 78725,TX,Travis,Austin & Central Texas,Austin,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,1,1
-78727,TX,Travis,Austin & Central Texas,Austin,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
 78741,TX,Travis,Austin & Central Texas,Austin,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 78745,TX,Travis,Austin & Central Texas,Austin,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
 78747,TX,Travis,Austin & Central Texas,Austin,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
@@ -522,22 +530,17 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 79035,TX,Parmer,West Texas & Panhandle,Friona,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
 79036,TX,Hutchinson,West Texas & Panhandle,Fritch,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
 79045,TX,Dallas,Dallas-Fort Worth,Hereford,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
-79070,TX,Ochiltree,West Texas & Panhandle,Perryton,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
 79088,TX,Swisher,West Texas & Panhandle,Tulia,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
 79104,TX,Potter,West Texas & Panhandle,Amarillo,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
-79108,TX,Potter,West Texas & Panhandle,Amarillo,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-79110,TX,Randall,West Texas & Panhandle,Amarillo,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,1,1
 79118,TX,Randall,West Texas & Panhandle,Amarillo,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
 79124,TX,Potter,West Texas & Panhandle,Amarillo,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
 79226,TX,Donley,West Texas & Panhandle,Clarendon,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
-79316,TX,Terry,West Texas & Panhandle,Brownfield,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0
 79329,TX,Lubbock,West Texas & Panhandle,Idalou,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
 79331,TX,Dawson,West Texas & Panhandle,Lamesa,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
 79339,TX,Lamb,West Texas & Panhandle,Littlefield,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
 79360,TX,Gaines,West Texas & Panhandle,Seminole,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
 79364,TX,Lubbock,West Texas & Panhandle,Slaton,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
 79381,TX,Lynn,West Texas & Panhandle,Wilson,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
-79403,TX,Lubbock,West Texas & Panhandle,Lubbock,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,1,0,0,0,0,1,1
 79404,TX,Lubbock,West Texas & Panhandle,Lubbock,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0
 79413,TX,Lubbock,West Texas & Panhandle,Lubbock,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0
 79415,TX,Lubbock,West Texas & Panhandle,Lubbock,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
@@ -548,6 +551,7 @@ zip,state,county,region,city,leads,leads_auto,leads_home,leads_apr_2025,leads_ma
 79606,TX,Taylor,West Texas & Panhandle,Abilene,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0
 79731,TX,Crane,West Texas & Panhandle,Crane,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
 79744,TX,Pecos,West Texas & Panhandle,Iraan,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
+79762,TX,Ector,West Texas & Panhandle,Odessa,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
 79763,TX,Ector,West Texas & Panhandle,Odessa,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
 79764,TX,Ector,West Texas & Panhandle,Odessa,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0
 79765,TX,Ector,West Texas & Panhandle,Odessa,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
